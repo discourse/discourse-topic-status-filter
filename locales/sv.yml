@@ -5,3 +5,7 @@
 # https://translate.discourse.org/
 
 sv:
+  topic_status_filter:
+    all: "Alla"
+    open: "Öppna"
+    closed: "Stängda"
